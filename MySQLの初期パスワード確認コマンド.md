@@ -1,0 +1,1 @@
+sudo cat /var/log/mysqld.log | grep "A temporary password"
